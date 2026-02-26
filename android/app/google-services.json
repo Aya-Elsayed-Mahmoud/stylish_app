@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "888261337173",
+    "project_id": "stylishapp-9bdb9",
+    "storage_bucket": "stylishapp-9bdb9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888261337173:android:5b1a11c8ea094f2410f4dc",
+        "android_client_info": {
+          "package_name": "com.example.stylish_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "888261337173-nhrqri5i61bkaiuhg1mtr49b0bcdin5l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7R_ZyzjknhK3a18RQ0cFo9nCePwlCTx8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "888261337173-nhrqri5i61bkaiuhg1mtr49b0bcdin5l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -29,7 +29,6 @@ class AppTheme {
       ),
 
       textTheme: TextTheme(
-        /// Skip - Buttons Text
         labelLarge: TextStyle(
           fontSize: 18 * scale,
           fontWeight: FontWeightHelper.semiBold,
@@ -47,10 +46,25 @@ class AppTheme {
           fontWeight: FontWeightHelper.semiBold,
           color: AppColors.gray,
         ),
-        displayLarge: TextStyle(
+        displayMedium: TextStyle(
           fontSize: 24 * scale,
           fontWeight: FontWeightHelper.extraBold,
           color: AppColors.primary,
+        ),
+        displayLarge: TextStyle(
+          fontSize: 36 * scale,
+          fontWeight: FontWeightHelper.bold,
+          color: AppColors.primary,
+        ),
+        bodySmall: TextStyle(
+          fontSize: 12 * scale,
+          fontWeight: FontWeightHelper.medium,
+          color: AppColors.darkGray,
+        ),
+        labelSmall: TextStyle(
+          fontSize: 12 * scale,
+          fontWeight: FontWeightHelper.regular,
+          color: AppColors.pinkRed,
         ),
       ),
     );
