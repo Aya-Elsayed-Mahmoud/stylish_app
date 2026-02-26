@@ -49,7 +49,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   Future<void> finishOnboarding() async {
     await repository.completeOnboarding();
     if (!mounted) return;
-    context.pushNamedAndRemoveUntil(Routes.home);
+    context.pushNamedAndRemoveUntil(Routes.login);
   }
 
   @override
